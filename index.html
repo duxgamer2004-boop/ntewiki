@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neverness to Everness - Hivatalos Ismertető</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap');
+        
+        :root {
+            --primary: #6e00ff;
+            --dark: #0a0a0a;
+            --accent: #ff00aa;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a0033 100%);
+            color: #e0e0e0;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        header {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)), url('https://nte.perfectworld.com/assets/images/hero.jpg') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+        }
+        
+        .hero-content {
+            max-width: 900px;
+            z-index: 2;
+        }
+        
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 4.5rem;
+            background: linear-gradient(90deg, #6e00ff, #ff00aa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 20px;
+            text-shadow: 0 0 40px rgba(110, 0, 255, 0.5);
+        }
+        
+        .subtitle {
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            color: #ccc;
+        }
+        
+        .release-date {
+            background: rgba(255,255,255,0.1);
+            padding: 12px 40px;
+            border-radius: 50px;
+            display: inline-block;
+            font-size: 1.3rem;
+            font-weight: 600;
+            border: 2px solid var(--primary);
+            margin-bottom: 40px;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 16px 40px;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.2rem;
+            transition: all 0.3s;
+            box-shadow: 0 10px 30px rgba(110, 0, 255, 0.4);
+        }
+        
+        .btn:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 20px 40px rgba(110, 0, 255, 0.6);
+        }
+        
+        section {
+            padding: 100px 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        h2 {
+            font-size: 3rem;
+            margin-bottom: 40px;
+            text-align: center;
+            background: linear-gradient(90deg, #6e00ff, #ff00aa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .about {
+            background: rgba(255,255,255,0.03);
+            border-radius: 20px;
+            padding: 60px;
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+        
+        .feature-card {
+            background: rgba(20, 20, 40, 0.8);
+            border-radius: 16px;
+            padding: 40px 30px;
+            text-align: center;
+            transition: all 0.4s;
+            border: 1px solid rgba(110, 0, 255, 0.2);
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-15px);
+            border-color: var(--primary);
+            box-shadow: 0 20px 40px rgba(110, 0, 255, 0.2);
+        }
+        
+        .platform-logos {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+        
+        .platform-logos img {
+            height: 50px;
+            filter: brightness(1.2);
+        }
+        
+        .trailer {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 16px;
+            background: #000;
+        }
+        
+        .trailer iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+            background: rgba(20, 20, 40, 0.6);
+        }
+        
+        th, td {
+            padding: 18px;
+            text-align: left;
+            border-bottom: 1px solid rgba(110, 0, 255, 0.2);
+        }
+        
+        th {
+            background: rgba(110, 0, 255, 0.2);
+            color: #fff;
+        }
+        
+        footer {
+            background: #050505;
+            text-align: center;
+            padding: 60px 20px;
+            color: #888;
+        }
+        
+        .glow {
+            text-shadow: 0 0 20px rgba(110, 0, 255, 0.6);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="hero-content">
+            <h1 class="logo">NEVERNESS<br>TO EVERNESS</h1>
+            <p class="subtitle">Supernatural Urban Open-World RPG</p>
+            <div class="release-date">Hivatalos megjelenés: <strong>2026. április 29.</strong></div>
+            <a href="https://nte.perfectworld.com/" target="_blank" class="btn">Játssz most – Ingyenes!</a>
+            <p style="margin-top: 30px; font-size: 1.1rem;">Fejlesztő: <strong>Hotta Studio</strong> (Tower of Fantasy alkotói)</p>
+        </div>
+    </header>
+
+    <section id="rolunk">
+        <div class="about">
+            <h2>Mi az a Neverness to Everness?</h2>
+            <p style="font-size: 1.25rem; text-align: center; max-width: 800px; margin: 0 auto 40px;">
+                A <strong>Neverness to Everness (NTE)</strong> egy ingyenes, természetfeletti városi nyílt világú akció-RPG. 
+                A játékban egy különös anomáliákkal teli modern metropoliszban, <strong>Hethereau</strong>-ban játszol, 
+                ahol te vagy az első „Appraiser” – a rejtélyes jelenségek nyomozója és harcosa.
+            </p>
+            
+            <p style="text-align: center; font-size: 1.1rem; color: #bbb;">
+                Kombinálja a lélegzetelállító városi felfedezést, dinamikus harcrendszert, 
+                természetfeletti képességeket és mély történetet. Unreal Engine 5 hajtja, 
+                így gyönyörű látványvilággal és realisztikus fizikával rendelkezik.
+            </p>
+        </div>
+    </section>
+
+    <section style="background: rgba(10,10,30,0.6);">
+        <h2>Játékmenet jellemzők</h2>
+        <div class="features">
+            <div class="feature-card">
+                <h3>🌆 Nyílt világú város</h3>
+                <p>Hethereau hatalmas, élő metropolisz: tetőtéri lakások, kávézók, utcák, amelyek tele vannak anomáliákkal. Fedezd fel gyalog, autóval vagy más járművekkel.</p>
+            </div>
+            <div class="feature-card">
+                <h3>⚔️ Dinamikus harc</h3>
+                <p>Gyors, akciódús harc természetfeletti képességekkel. Változtass fegyvert, használd az anomáliák erejét az ellenségek ellen.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🔍 Anomália nyomozás</h3>
+                <p>Te vagy az Appraiser. Vizsgáld a furcsa jelenségeket, oldj meg rejtélyeket és védd meg a várost a veszélyektől.</p>
+            </div>
+            <div class="feature-card">
+                <h3>👥 Karakterek &amp; történet</h3>
+                <p>Lenyűgöző karakterek, mély lore és több végkifejlet. Egyedülálló történet a természetfeletti és a mindennapi élet határán.</p>
+            </div>
+            <div class="feature-card">
+                <h3>📱 Cross-Platform</h3>
+                <p>Egyazon fiókkal játszhatod PC-n, PlayStation 5-ön, Androidon és iOS-en.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🎮 Első személyű mód</h3>
+                <p>Teljes immerszió – kapcsold be az első személyű nézetet a még mélyebb élményért.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Hivatalos Trailer</h2>
+        <div class="trailer">
+            <iframe width="560" height="315" 
+                    src="https://www.youtube.com/embed/iPVQm675Rmg" 
+                    title="Neverness to Everness Announcement Trailer" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen></iframe>
+        </div>
+        <p style="text-align: center; margin-top: 20px; color: #aaa;">
+            Nézd meg a hivatalos bejelentő trailert!
+        </p>
+    </section>
+
+    <section style="background: rgba(10,10,30,0.6);">
+        <h2>Rendszerkövetelmények (PC)</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th></th>
+                    <th>Minimum</th>
+                    <th>Ajánlott</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Operációs rendszer</strong></td>
+                    <td>Windows 10/11 (64-bit)</td>
+                    <td>Windows 10/11 (64-bit)</td>
+                </tr>
+                <tr>
+                    <td><strong>Processzor</strong></td>
+                    <td>Intel Core i7-10700 / AMD Ryzen 7 3700X</td>
+                    <td>Intel Core i7-12700 / AMD Ryzen 5 5800X</td>
+                </tr>
+                <tr>
+                    <td><strong>Memória</strong></td>
+                    <td>16 GB RAM</td>
+                    <td>32 GB RAM</td>
+                </tr>
+                <tr>
+                    <td><strong>Videókártya</strong></td>
+                    <td>NVIDIA GTX 1660 / AMD RX 5600 XT / Intel Arc A580</td>
+                    <td>NVIDIA RTX 3060 / AMD RX 6600 XT / Intel Arc B580</td>
+                </tr>
+                <tr>
+                    <td><strong>Tárhely</strong></td>
+                    <td>60 GB SSD</td>
+                    <td>60 GB SSD</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <p><strong>Mobil:</strong> Android 10+ (Snapdragon 855+ ajánlott) • iOS (iPhone 12 Pro vagy újabb)</p>
+    </section>
+
+    <section>
+        <h2>Platformok</h2>
+        <div class="platform-logos">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Windows_logo_-_2021.svg" alt="Windows">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/0f/PlayStation_5_logo.svg" alt="PS5" style="height: 70px;">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Android_logo_2019.svg" alt="Android">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="iOS" style="height: 60px;">
+        </div>
+        <p style="text-align: center; margin-top: 30px; font-size: 1.3rem;">
+            <strong>Ingyenesen játszható (Free-to-Play)</strong> minden platformon
+        </p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Hotta Studio • Perfect World Games</p>
+        <p>Hivatalos weboldal: <a href="https://nte.perfectworld.com/" target="_blank" style="color: #6e00ff;">nte.perfectworld.com</a></p>
+        <p style="margin-top: 20px; font-size: 0.9rem;">
+            Ez az ismertető csak tájékoztató jellegű. A legfrissebb információkért látogasd meg a hivatalos oldalt.
+        </p>
+    </footer>
+
+    <script>
+        // Egyszerű parallax effekt a hero háttérhez
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            const scroll = window.scrollY;
+            header.style.backgroundPositionY = `${scroll * 0.5}px`;
+        });
+    </script>
+</body>
+</html>
